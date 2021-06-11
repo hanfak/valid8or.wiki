@@ -6,7 +6,7 @@ Here you can find the documentation and examples for this library.
 
 Valid8or is a lightweight java validation library. 
 
-Features: 
+### Features: 
 * Readable interface
 * Fluent builder style DSL, which guides the user to the correct options
 * It uses predicate lambdas for rules, and specific exceptions with exception message for each validation rule, with access to the input. 
@@ -18,7 +18,7 @@ Features:
 
 The aim of this library is to have a DSL that makes it easy to write complex validation rules, and if they fail an exception is thrown.
 
-The current implementation allows the user to:
+## The current implementation allows the user to:
 
 Must Satisfy
 * Apply multiple validation rules to some input. If **one** validation rule fails then it's corresponding exception will be thrown. If all rules passes then the input is valid
