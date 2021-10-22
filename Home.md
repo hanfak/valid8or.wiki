@@ -8,7 +8,7 @@ Valid8or is a lightweight java validation library.
 
 ### Features: 
 * Readable interface
-* Fluent builder style DSL, which guides the user to the correct options
+* Fluent builder style DSL, which guides the user to the correct options, reducing hidden ordering usage
 * Create multiple and easy to read validation rules
 * It uses predicate lambdas for rules, and specific exceptions with an exception message for each validation rule, with access to the input. 
 * Instead of stating a specific exception, you can just specify an exception message and a default exception will be used.
